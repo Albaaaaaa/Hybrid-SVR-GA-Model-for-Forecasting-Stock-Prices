@@ -1,0 +1,4 @@
+Tahapan,Jumlah Data Train,Jumlah Data Test,Total Data,Jumlah Fitur,Keterangan
+1. Data Transformasi (Raw),961,241,1202,4 kolom (OHLC + Volume + Perubahan%),Data setelah transformasi format dan cleaning
+2. Data Lag Feature,960,241,1201,"4 fitur (Open, High, Low, Close dari t-1) + 1 target",Data dengan lag feature untuk time series (lag=1)
+3. Data Normalisasi,960,241,1201,4 fitur (normalized),Data setelah normalisasi menggunakan MinMaxScaler
